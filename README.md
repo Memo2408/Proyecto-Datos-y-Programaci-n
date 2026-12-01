@@ -11,7 +11,8 @@ Las puntuaciones se guardan en `data/puntuaciones.txt` (alias, puntos acumulados
 
 ## Integrantes
 
-- Guillermo Josué Cortez Salazar
+- Guillermo Josue Cortez Salazar
+- Hector Alfonso Dichi Sandoval
 
 ## Requisitos del sistema
 
