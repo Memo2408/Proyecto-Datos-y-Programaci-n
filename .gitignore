@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.obj
+data/puntuaciones.txt
+screenshot*.png
+assets/sounds/musica.*
